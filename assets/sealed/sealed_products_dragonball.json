@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "Dragon Ball Super Fusion World",
-  "product_count": 172,
+  "product_count": 175,
   "products": [
     {
       "product_id": 535546,
@@ -1078,8 +1078,8 @@
       "group_id": 24896,
       "published_on": "2027-01-22T00:00:00",
       "tcgplayer_url": "https://www.tcgplayer.com/product/721538/dragon-ball-super-fusion-world-starter-deck-14-the-prince-of-saiyan-starter-deck-14-the-prince-of-saiyan-display",
-      "local_image_small": null,
-      "local_image_large": null
+      "local_image_small": "assets/sealed/dragonball/dbs-starter-deck-14-the-prince-of-saiyan/721538_small.jpg",
+      "local_image_large": "assets/sealed/dragonball/dbs-starter-deck-14-the-prince-of-saiyan/721538_large.jpg"
     },
     {
       "product_id": 535552,
@@ -1344,6 +1344,39 @@
       "tcgplayer_url": "https://www.tcgplayer.com/product/711584/dragon-ball-super-fusion-world-story-booster-01-story-booster-01-sleeved-booster-pack",
       "local_image_small": "assets/sealed/dragonball/dbs-story-booster-01/711584_small.jpg",
       "local_image_large": "assets/sealed/dragonball/dbs-story-booster-01/711584_large.jpg"
+    },
+    {
+      "product_id": 735951,
+      "name": "Story Booster 02 Booster Box",
+      "set_name": "Story Booster 02",
+      "set_code": "dbs-story-booster-02",
+      "group_id": 24963,
+      "published_on": "2027-01-15T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735951/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-box",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735952,
+      "name": "Story Booster 02 Booster Box Case",
+      "set_name": "Story Booster 02",
+      "set_code": "dbs-story-booster-02",
+      "group_id": 24963,
+      "published_on": "2027-01-15T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735952/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-box-case",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735953,
+      "name": "Story Booster 02 Booster Pack",
+      "set_name": "Story Booster 02",
+      "set_code": "dbs-story-booster-02",
+      "group_id": 24963,
+      "published_on": "2027-01-15T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735953/dragon-ball-super-fusion-world-story-booster-02-story-booster-02-booster-pack",
+      "local_image_small": "assets/sealed/dragonball/dbs-story-booster-02/735953_small.jpg",
+      "local_image_large": "assets/sealed/dragonball/dbs-story-booster-02/735953_large.jpg"
     },
     {
       "product_id": 596284,

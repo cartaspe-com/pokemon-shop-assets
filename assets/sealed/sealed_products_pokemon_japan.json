@@ -1,7 +1,7 @@
 {
   "source": "tcgapi.dev",
   "category": "Pokemon Japan",
-  "product_count": 291,
+  "product_count": 294,
   "products": [
     {
       "product_id": 637386,
@@ -3494,6 +3494,42 @@
       "local_image_small": "assets/tcgapi_pokemon-japan/1900462/100048987.jpg",
       "local_image_large": "assets/tcgapi_pokemon-japan/1900462/100048987.jpg",
       "tcgapi_set_id": 1900462
+    },
+    {
+      "product_id": 732941,
+      "name": "Mega Feraligatr ex, Mega Dragonite ex & Mega Gengar ex Special Deck Set",
+      "set_name": "mG: Mega Feraligatr ex, Mega Dragonite ex, and Mega Gengar ex Special Deck Set",
+      "set_code": null,
+      "group_id": 24945,
+      "published_on": "2026-11-13",
+      "tcgplayer_url": null,
+      "local_image_small": "assets/tcgapi_pokemon-japan/1900465/100243640.jpg",
+      "local_image_large": "assets/tcgapi_pokemon-japan/1900465/100243640.jpg",
+      "tcgapi_set_id": 1900465
+    },
+    {
+      "product_id": 735156,
+      "name": "Aura Seeker Booster Box",
+      "set_name": "M7: Aura Seeker",
+      "set_code": null,
+      "group_id": 24956,
+      "published_on": "2026-11-27",
+      "tcgplayer_url": null,
+      "local_image_small": "assets/tcgapi_pokemon-japan/1900466/100271632.jpg",
+      "local_image_large": "assets/tcgapi_pokemon-japan/1900466/100271632.jpg",
+      "tcgapi_set_id": 1900466
+    },
+    {
+      "product_id": 735157,
+      "name": "Aura Seeker Booster Pack",
+      "set_name": "M7: Aura Seeker",
+      "set_code": null,
+      "group_id": 24956,
+      "published_on": "2026-11-27",
+      "tcgplayer_url": null,
+      "local_image_small": "assets/tcgapi_pokemon-japan/1900466/100271633.jpg",
+      "local_image_large": "assets/tcgapi_pokemon-japan/1900466/100271633.jpg",
+      "tcgapi_set_id": 1900466
     }
   ]
 }
