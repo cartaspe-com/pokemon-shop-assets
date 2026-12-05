@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "YuGiOh",
-  "product_count": 1222,
+  "product_count": 1225,
   "products": [
     {
       "product_id": 509131,
@@ -5978,14 +5978,25 @@
     },
     {
       "product_id": 736402,
-      "name": "Immortal Phoenix  Booster Box  [1st Edition]",
+      "name": "Immortal Phoenix Booster Box  [1st Edition]",
       "set_name": "Immortal Phoenix",
       "set_code": "ygo-immortal-phoenix",
       "group_id": 24944,
       "published_on": "2027-01-29T00:00:00",
-      "tcgplayer_url": "https://www.tcgplayer.com/product/736402/yugioh-immortal-phoenix-immortal-phoenix -booster-box-1st-edition",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/736402/yugioh-immortal-phoenix-immortal-phoenix-booster-box-1st-edition",
       "local_image_small": null,
       "local_image_large": null
+    },
+    {
+      "product_id": 736403,
+      "name": "Immortal Phoenix Booster Pack  [1st Edition]",
+      "set_name": "Immortal Phoenix",
+      "set_code": "ygo-immortal-phoenix",
+      "group_id": 24944,
+      "published_on": "2027-01-29T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/736403/yugioh-immortal-phoenix-immortal-phoenix booster-pack-1st-edition",
+      "local_image_small": "assets/sealed/yugioh/ygo-immortal-phoenix/736403_small.jpg",
+      "local_image_large": "assets/sealed/yugioh/ygo-immortal-phoenix/736403_large.jpg"
     },
     {
       "product_id": 173413,
@@ -6851,7 +6862,7 @@
       "set_name": "Legendary Dragon Decks (2020 Date Reprint)",
       "set_code": "ygo-legendary-dragon-decks-2020-date-reprint",
       "group_id": 23984,
-      "published_on": "2026-12-03T20:00:06.8582683Z",
+      "published_on": "2026-12-04T20:00:06.2413736Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/628125/yugioh-legendary-dragon-decks-2020-date-reprint-legendary-dragon-decks-collectors-set-2020-date-reprint",
       "local_image_small": "assets/sealed/yugioh/ygo-legendary-dragon-decks-2020-date-reprint/628125_small.jpg",
       "local_image_large": "assets/sealed/yugioh/ygo-legendary-dragon-decks-2020-date-reprint/628125_large.jpg"
@@ -7812,6 +7823,28 @@
       "tcgplayer_url": "https://www.tcgplayer.com/product/246446/yugioh-maximum-gold-el-dorado-maximum-gold-el-dorado-mini-box-set-1st-edition",
       "local_image_small": "assets/sealed/yugioh/ygo-maximum-gold-el-dorado/246446_small.jpg",
       "local_image_large": "assets/sealed/yugioh/ygo-maximum-gold-el-dorado/246446_large.jpg"
+    },
+    {
+      "product_id": 736727,
+      "name": "Maze of Machines Booster Box [1st Edition]",
+      "set_name": "Maze of Machines",
+      "set_code": "ygo-maze-of-machines",
+      "group_id": 24965,
+      "published_on": "2027-03-19T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/736727/yugioh-maze-of-machines-maze-of-machines-booster-box-1st-edition",
+      "local_image_small": "assets/sealed/yugioh/ygo-maze-of-machines/736727_small.jpg",
+      "local_image_large": "assets/sealed/yugioh/ygo-maze-of-machines/736727_large.jpg"
+    },
+    {
+      "product_id": 736728,
+      "name": "Maze of Machines Booster Pack [1st Edition]",
+      "set_name": "Maze of Machines",
+      "set_code": "ygo-maze-of-machines",
+      "group_id": 24965,
+      "published_on": "2027-03-19T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/736728/yugioh-maze-of-machines-maze-of-machines-booster-pack-1st-edition",
+      "local_image_small": null,
+      "local_image_large": null
     },
     {
       "product_id": 725258,
@@ -13319,7 +13352,7 @@
       "set_name": "World Championship JPP Cards",
       "set_code": "ygo-world-championship-jpp-cards",
       "group_id": 2353,
-      "published_on": "2026-12-03T20:00:06.8582683Z",
+      "published_on": "2026-12-04T20:00:06.2413736Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/178084/yugioh-world-championship-jpp-cards-world-championship-2018-pack",
       "local_image_small": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/178084_small.jpg",
       "local_image_large": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/178084_large.jpg"
@@ -13330,7 +13363,7 @@
       "set_name": "World Championship JPP Cards",
       "set_code": "ygo-world-championship-jpp-cards",
       "group_id": 2353,
-      "published_on": "2026-12-03T20:00:06.8582683Z",
+      "published_on": "2026-12-04T20:00:06.2413736Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/196864/yugioh-world-championship-jpp-cards-world-championship-2019-pack",
       "local_image_small": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/196864_small.jpg",
       "local_image_large": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/196864_large.jpg"
@@ -13341,7 +13374,7 @@
       "set_name": "World Championship JPP Cards",
       "set_code": "ygo-world-championship-jpp-cards",
       "group_id": 2353,
-      "published_on": "2026-12-03T20:00:06.8582683Z",
+      "published_on": "2026-12-04T20:00:06.2413736Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/721860/yugioh-world-championship-jpp-cards-world-championship-2023-pack",
       "local_image_small": null,
       "local_image_large": null
