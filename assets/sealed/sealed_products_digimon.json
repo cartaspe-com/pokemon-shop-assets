@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "Digimon Card Game",
-  "product_count": 329,
+  "product_count": 353,
   "products": [
     {
       "product_id": 484841,
@@ -1423,6 +1423,28 @@
       "local_image_large": "assets/sealed/digimon/dgm-digimon-promotion-cards/704963_large.jpg"
     },
     {
+      "product_id": 736131,
+      "name": "Store Tournament 2026 Vol.4 Participation Pack",
+      "set_name": "Digimon Promotion Cards",
+      "set_code": "dgm-digimon-promotion-cards",
+      "group_id": 2737,
+      "published_on": "2020-01-24T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/736131/digimon-card-game-digimon-promotion-cards-store-tournament-2026-vol4-participation-pack",
+      "local_image_small": "assets/sealed/digimon/dgm-digimon-promotion-cards/736131_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-digimon-promotion-cards/736131_large.jpg"
+    },
+    {
+      "product_id": 736135,
+      "name": "Store Tournament 2026 Vol.4 Winner Pack",
+      "set_name": "Digimon Promotion Cards",
+      "set_code": "dgm-digimon-promotion-cards",
+      "group_id": 2737,
+      "published_on": "2020-01-24T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/736135/digimon-card-game-digimon-promotion-cards-store-tournament-2026-vol4-winner-pack",
+      "local_image_small": "assets/sealed/digimon/dgm-digimon-promotion-cards/736135_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-digimon-promotion-cards/736135_large.jpg"
+    },
+    {
       "product_id": 244268,
       "name": "Tamer Battle Pack 1",
       "set_name": "Digimon Promotion Cards",
@@ -2079,6 +2101,248 @@
       "group_id": 24865,
       "published_on": "2026-12-11T00:00:00",
       "tcgplayer_url": "https://www.tcgplayer.com/product/714848/digimon-card-game-ignition-of-x-ignition-of-x-booster-pack",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735410,
+      "name": "Gemmon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735410/digimon-card-game-ignition-of-x-release-event-cards-gemmon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735373,
+      "name": "Gizmon: XT",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735373/digimon-card-game-ignition-of-x-release-event-cards-gizmon-xt",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735378,
+      "name": "Hisyaryumon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735378/digimon-card-game-ignition-of-x-release-event-cards-hisyaryumon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735367,
+      "name": "JumboGamemon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735367/digimon-card-game-ignition-of-x-release-event-cards-jumbogamemon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735412,
+      "name": "Kanata Hondo",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735412/digimon-card-game-ignition-of-x-release-event-cards-kanata-hondo",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735380,
+      "name": "Keenan Crier",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735380/digimon-card-game-ignition-of-x-release-event-cards-keenan-crier",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735392,
+      "name": "KingChessmon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735392/digimon-card-game-ignition-of-x-release-event-cards-kingchessmon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735370,
+      "name": "Liollmon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735370/digimon-card-game-ignition-of-x-release-event-cards-liollmon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735371,
+      "name": "LoaderLeomon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735371/digimon-card-game-ignition-of-x-release-event-cards-loaderleomon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735401,
+      "name": "Lotosmon (BT27-055)",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735401/digimon-card-game-ignition-of-x-release-event-cards-lotosmon-bt27-055",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735405,
+      "name": "MachGaogamon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735405/digimon-card-game-ignition-of-x-release-event-cards-machgaogamon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735389,
+      "name": "Makoto Kuonji",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735389/digimon-card-game-ignition-of-x-release-event-cards-makoto-kuonji",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735394,
+      "name": "Mamemon (X Antibody)",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735394/digimon-card-game-ignition-of-x-release-event-cards-mamemon-x-antibody",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735407,
+      "name": "MirageGaogamon // Full Moon Blaster",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735407/digimon-card-game-ignition-of-x-release-event-cards-miragegaogamon-full-moon-blaster",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735387,
+      "name": "Monarchlizamon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735387/digimon-card-game-ignition-of-x-release-event-cards-monarchlizamon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735397,
+      "name": "Nanami, Kouki, & Ivan",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735397/digimon-card-game-ignition-of-x-release-event-cards-nanami-kouki-and-ivan",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735395,
+      "name": "PrinceMamemon (X Antibody)",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735395/digimon-card-game-ignition-of-x-release-event-cards-princemamemon-x-antibody",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735376,
+      "name": "Pristimon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735376/digimon-card-game-ignition-of-x-release-event-cards-pristimon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735372,
+      "name": "ProtoGizmon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735372/digimon-card-game-ignition-of-x-release-event-cards-protogizmon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735393,
+      "name": "QueenChessmon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735393/digimon-card-game-ignition-of-x-release-event-cards-queenchessmon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735400,
+      "name": "Quetzalmon",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735400/digimon-card-game-ignition-of-x-release-event-cards-quetzalmon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 735383,
+      "name": "Ravemon // Ame-no-Ohabari",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/735383/digimon-card-game-ignition-of-x-release-event-cards-ravemon-ame-no-ohabari",
       "local_image_small": null,
       "local_image_large": null
     },
