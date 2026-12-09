@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "Digimon Card Game",
-  "product_count": 353,
+  "product_count": 354,
   "products": [
     {
       "product_id": 484841,
@@ -2136,6 +2136,17 @@
       "tcgplayer_url": "https://www.tcgplayer.com/product/735378/digimon-card-game-ignition-of-x-release-event-cards-hisyaryumon",
       "local_image_small": null,
       "local_image_large": null
+    },
+    {
+      "product_id": 737878,
+      "name": "Ignition of X Release Event Pack",
+      "set_name": "Ignition of X Release Event Cards",
+      "set_code": "dgm-ignition-of-x-release-event-cards",
+      "group_id": 24866,
+      "published_on": "2026-12-11T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/737878/digimon-card-game-ignition-of-x-release-event-cards-ignition-of-x-release-event-pack",
+      "local_image_small": "assets/sealed/digimon/dgm-ignition-of-x-release-event-cards/737878_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-ignition-of-x-release-event-cards/737878_large.jpg"
     },
     {
       "product_id": 735367,
