@@ -1,7 +1,7 @@
 {
   "source": "tcgapi.dev",
   "category": "Pokemon Japan",
-  "product_count": 294,
+  "product_count": 295,
   "products": [
     {
       "product_id": 637386,
@@ -3530,6 +3530,18 @@
       "local_image_small": "assets/tcgapi_pokemon-japan/1900466/100271633.jpg",
       "local_image_large": "assets/tcgapi_pokemon-japan/1900466/100271633.jpg",
       "tcgapi_set_id": 1900466
+    },
+    {
+      "product_id": 648589,
+      "name": "Premium Trainer Box MEGA",
+      "set_name": "MA: Premium Trainer Box MEGA",
+      "set_code": null,
+      "group_id": 24972,
+      "published_on": "2025-08-01",
+      "tcgplayer_url": null,
+      "local_image_small": "assets/tcgapi_pokemon-japan/1900467/985752.jpg",
+      "local_image_large": "assets/tcgapi_pokemon-japan/1900467/985752.jpg",
+      "tcgapi_set_id": 1900467
     }
   ]
 }
