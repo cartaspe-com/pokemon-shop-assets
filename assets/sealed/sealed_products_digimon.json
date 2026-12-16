@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "Digimon Card Game",
-  "product_count": 354,
+  "product_count": 357,
   "products": [
     {
       "product_id": 484841,
@@ -3513,6 +3513,28 @@
       "local_image_large": "assets/sealed/digimon/dgm-starter-deck-25-rubeusdramon/730028_large.jpg"
     },
     {
+      "product_id": 739053,
+      "name": "Creepymon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739053/digimon-card-game-malevolent-vii-creepymon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 739052,
+      "name": "DemiDevimon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739052/digimon-card-game-malevolent-vii-demidevimon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
       "product_id": 736144,
       "name": "Malevolent VII Booster Box",
       "set_name": "Malevolent VII",
@@ -3542,6 +3564,17 @@
       "group_id": 24931,
       "published_on": "2027-01-22T00:00:00",
       "tcgplayer_url": "https://www.tcgplayer.com/product/736143/digimon-card-game-malevolent-vii-malevolent-vii-booster-pack",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 739049,
+      "name": "Pagumon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739049/digimon-card-game-malevolent-vii-pagumon",
       "local_image_small": null,
       "local_image_large": null
     },

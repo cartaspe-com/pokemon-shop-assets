@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "Riftbound",
-  "product_count": 85,
+  "product_count": 86,
   "products": [
     {
       "product_id": 714486,
@@ -433,24 +433,68 @@
       "local_image_large": "assets/sealed/riftbound/rb-radiance/711446_large.jpg"
     },
     {
+      "product_id": 732649,
+      "name": "Riftbound x K/DA: Couture Collection (Sealed Promotional Bundle)",
+      "set_name": "Riftbound Bundles",
+      "set_code": "rb-riftbound-bundles-24977",
+      "group_id": 24977,
+      "published_on": "2026-12-01T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/732649/riftbound-league-of-legends-trading-card-game-riftbound-bundles-riftbound-x-k-da-couture-collection-sealed-promotional-bundle",
+      "local_image_small": "assets/sealed/riftbound/rb-riftbound-x-k-da-couture-collection/732649_small.jpg",
+      "local_image_large": "assets/sealed/riftbound/rb-riftbound-x-k-da-couture-collection/732649_large.jpg"
+    },
+    {
+      "product_id": 658333,
+      "name": "Riftbound: Worlds Bundle 2025",
+      "set_name": "Riftbound Bundles",
+      "set_code": "rb-riftbound-bundles-24977",
+      "group_id": 24977,
+      "published_on": "2026-12-01T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/658333/riftbound-league-of-legends-trading-card-game-riftbound-bundles-riftbound-worlds-bundle-2025",
+      "local_image_small": "assets/sealed/riftbound/rb-riftbound-worlds-bundle-2025/658333_small.jpg",
+      "local_image_large": "assets/sealed/riftbound/rb-riftbound-worlds-bundle-2025/658333_large.jpg"
+    },
+    {
+      "product_id": 738952,
+      "name": "Riftbound: Worlds Bundle 2026",
+      "set_name": "Riftbound Bundles",
+      "set_code": "rb-riftbound-bundles-24977",
+      "group_id": 24977,
+      "published_on": "2026-12-01T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/738952/riftbound-league-of-legends-trading-card-game-riftbound-bundles-riftbound-worlds-bundle-2026",
+      "local_image_small": "assets/sealed/riftbound/rb-riftbound-bundles-24977/738952_small.jpg",
+      "local_image_large": "assets/sealed/riftbound/rb-riftbound-bundles-24977/738952_large.jpg"
+    },
+    {
+      "product_id": 710238,
+      "name": "Secret Garden Box",
+      "set_name": "Riftbound Bundles",
+      "set_code": "rb-riftbound-bundles-24977",
+      "group_id": 24977,
+      "published_on": "2026-12-01T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/710238/riftbound-league-of-legends-trading-card-game-riftbound-bundles-secret-garden-box",
+      "local_image_small": "assets/sealed/riftbound/rb-secret-garden/710238_small.jpg",
+      "local_image_large": "assets/sealed/riftbound/rb-secret-garden/710238_large.jpg"
+    },
+    {
       "product_id": 716007,
       "name": "T1 Worlds Champion Player Bundle",
-      "set_name": "T1 2025 Worlds Champion Bundles",
-      "set_code": "rb-riftbound-bundles",
-      "group_id": 24861,
-      "published_on": "2026-08-01T00:00:00",
-      "tcgplayer_url": "https://www.tcgplayer.com/product/716007/riftbound-league-of-legends-trading-card-game-t1-2025-worlds-champion-bundles-t1-worlds-champion-player-bundle",
+      "set_name": "Riftbound Bundles",
+      "set_code": "rb-riftbound-bundles-24977",
+      "group_id": 24977,
+      "published_on": "2026-12-01T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/716007/riftbound-league-of-legends-trading-card-game-riftbound-bundles-t1-worlds-champion-player-bundle",
       "local_image_small": "assets/sealed/riftbound/rb-riftbound-bundles/716007_small.jpg",
       "local_image_large": "assets/sealed/riftbound/rb-riftbound-bundles/716007_large.jpg"
     },
     {
       "product_id": 716008,
       "name": "T1 Worlds Champion Signature Edition Bundle",
-      "set_name": "T1 2025 Worlds Champion Bundles",
-      "set_code": "rb-riftbound-bundles",
-      "group_id": 24861,
-      "published_on": "2026-08-01T00:00:00",
-      "tcgplayer_url": "https://www.tcgplayer.com/product/716008/riftbound-league-of-legends-trading-card-game-t1-2025-worlds-champion-bundles-t1-worlds-champion-signature-edition-bundle",
+      "set_name": "Riftbound Bundles",
+      "set_code": "rb-riftbound-bundles-24977",
+      "group_id": 24977,
+      "published_on": "2026-12-01T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/716008/riftbound-league-of-legends-trading-card-game-riftbound-bundles-t1-worlds-champion-signature-edition-bundle",
       "local_image_small": "assets/sealed/riftbound/rb-riftbound-bundles/716008_small.jpg",
       "local_image_large": "assets/sealed/riftbound/rb-riftbound-bundles/716008_large.jpg"
     },
@@ -464,39 +508,6 @@
       "tcgplayer_url": "https://www.tcgplayer.com/product/655495/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-riftbound-league-of-legends-arcane-box-set",
       "local_image_small": "assets/sealed/riftbound/rb-riftbound-promotional-cards/655495_small.jpg",
       "local_image_large": "assets/sealed/riftbound/rb-riftbound-promotional-cards/655495_large.jpg"
-    },
-    {
-      "product_id": 658333,
-      "name": "Riftbound: Worlds Bundle 2025",
-      "set_name": "Riftbound Worlds Bundle 2025",
-      "set_code": "rb-riftbound-worlds-bundle-2025",
-      "group_id": 24502,
-      "published_on": "2025-10-28T00:00:00",
-      "tcgplayer_url": "https://www.tcgplayer.com/product/658333/riftbound-league-of-legends-trading-card-game-riftbound-worlds-bundle-2025-riftbound-worlds-bundle-2025",
-      "local_image_small": "assets/sealed/riftbound/rb-riftbound-worlds-bundle-2025/658333_small.jpg",
-      "local_image_large": "assets/sealed/riftbound/rb-riftbound-worlds-bundle-2025/658333_large.jpg"
-    },
-    {
-      "product_id": 732649,
-      "name": "Riftbound x K/DA: Couture Collection (Sealed Promotional Bundle)",
-      "set_name": "Riftbound x K/DA: Couture Collection",
-      "set_code": "rb-riftbound-x-k-da-couture-collection",
-      "group_id": 24943,
-      "published_on": "2026-11-11T00:00:00",
-      "tcgplayer_url": "https://www.tcgplayer.com/product/732649/riftbound-league-of-legends-trading-card-game-riftbound-x-k-da-couture-collection-riftbound-x-k-da-couture-collection-sealed-promotional-bundle",
-      "local_image_small": "assets/sealed/riftbound/rb-riftbound-x-k-da-couture-collection/732649_small.jpg",
-      "local_image_large": "assets/sealed/riftbound/rb-riftbound-x-k-da-couture-collection/732649_large.jpg"
-    },
-    {
-      "product_id": 710238,
-      "name": "Secret Garden Box",
-      "set_name": "Secret Garden",
-      "set_code": "rb-secret-garden",
-      "group_id": 24797,
-      "published_on": "2025-07-30T00:00:00",
-      "tcgplayer_url": "https://www.tcgplayer.com/product/710238/riftbound-league-of-legends-trading-card-game-secret-garden-secret-garden-box",
-      "local_image_small": "assets/sealed/riftbound/rb-secret-garden/710238_small.jpg",
-      "local_image_large": "assets/sealed/riftbound/rb-secret-garden/710238_large.jpg"
     },
     {
       "product_id": 678130,
