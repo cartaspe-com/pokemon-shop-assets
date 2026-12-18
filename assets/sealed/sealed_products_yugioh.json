@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "YuGiOh",
-  "product_count": 1225,
+  "product_count": 1227,
   "products": [
     {
       "product_id": 509131,
@@ -5984,8 +5984,8 @@
       "group_id": 24944,
       "published_on": "2027-01-29T00:00:00",
       "tcgplayer_url": "https://www.tcgplayer.com/product/736402/yugioh-immortal-phoenix-immortal-phoenix-booster-box-1st-edition",
-      "local_image_small": null,
-      "local_image_large": null
+      "local_image_small": "assets/sealed/yugioh/ygo-immortal-phoenix/736402_small.jpg",
+      "local_image_large": "assets/sealed/yugioh/ygo-immortal-phoenix/736402_large.jpg"
     },
     {
       "product_id": 736403,
@@ -6862,7 +6862,7 @@
       "set_name": "Legendary Dragon Decks (2020 Date Reprint)",
       "set_code": "ygo-legendary-dragon-decks-2020-date-reprint",
       "group_id": 23984,
-      "published_on": "2026-12-16T20:00:06.0839899Z",
+      "published_on": "2026-12-17T20:00:05.4422207Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/628125/yugioh-legendary-dragon-decks-2020-date-reprint-legendary-dragon-decks-collectors-set-2020-date-reprint",
       "local_image_small": "assets/sealed/yugioh/ygo-legendary-dragon-decks-2020-date-reprint/628125_small.jpg",
       "local_image_large": "assets/sealed/yugioh/ygo-legendary-dragon-decks-2020-date-reprint/628125_large.jpg"
@@ -11620,6 +11620,28 @@
       "local_image_large": "assets/sealed/yugioh/ygo-structure-deck-geargia-rampage/93523_large.jpg"
     },
     {
+      "product_id": 739111,
+      "name": "Structure Deck: HERO Force (All Foil Edition) Deck",
+      "set_name": "Structure Deck: HERO Force (All Foil Edition)",
+      "set_code": "ygo-structure-deck-hero-force-all-foil-edition",
+      "group_id": 24960,
+      "published_on": "2027-02-26T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739111/yugioh-structure-deck-hero-force-all-foil-edition-structure-deck-hero-force-all-foil-edition-deck",
+      "local_image_small": "assets/sealed/yugioh/ygo-structure-deck-hero-force-all-foil-edition/739111_small.jpg",
+      "local_image_large": "assets/sealed/yugioh/ygo-structure-deck-hero-force-all-foil-edition/739111_large.jpg"
+    },
+    {
+      "product_id": 739112,
+      "name": "Structure Deck: HERO Force (All Foil Edition) Deck Display",
+      "set_name": "Structure Deck: HERO Force (All Foil Edition)",
+      "set_code": "ygo-structure-deck-hero-force-all-foil-edition",
+      "group_id": 24960,
+      "published_on": "2027-02-26T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739112/yugioh-structure-deck-hero-force-all-foil-edition-structure-deck-hero-force-all-foil-edition-deck-display",
+      "local_image_small": "assets/sealed/yugioh/ygo-structure-deck-hero-force-all-foil-edition/739112_small.jpg",
+      "local_image_large": "assets/sealed/yugioh/ygo-structure-deck-hero-force-all-foil-edition/739112_large.jpg"
+    },
+    {
       "product_id": 94705,
       "name": "HERO Strike Structure Deck [1st Edition]",
       "set_name": "Structure Deck: HERO Strike",
@@ -13352,7 +13374,7 @@
       "set_name": "World Championship JPP Cards",
       "set_code": "ygo-world-championship-jpp-cards",
       "group_id": 2353,
-      "published_on": "2026-12-16T20:00:06.0839899Z",
+      "published_on": "2026-12-17T20:00:05.4422207Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/178084/yugioh-world-championship-jpp-cards-world-championship-2018-pack",
       "local_image_small": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/178084_small.jpg",
       "local_image_large": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/178084_large.jpg"
@@ -13363,7 +13385,7 @@
       "set_name": "World Championship JPP Cards",
       "set_code": "ygo-world-championship-jpp-cards",
       "group_id": 2353,
-      "published_on": "2026-12-16T20:00:06.0839899Z",
+      "published_on": "2026-12-17T20:00:05.4422207Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/196864/yugioh-world-championship-jpp-cards-world-championship-2019-pack",
       "local_image_small": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/196864_small.jpg",
       "local_image_large": "assets/sealed/yugioh/ygo-world-championship-jpp-cards/196864_large.jpg"
@@ -13374,7 +13396,7 @@
       "set_name": "World Championship JPP Cards",
       "set_code": "ygo-world-championship-jpp-cards",
       "group_id": 2353,
-      "published_on": "2026-12-16T20:00:06.0839899Z",
+      "published_on": "2026-12-17T20:00:05.4422207Z",
       "tcgplayer_url": "https://www.tcgplayer.com/product/721860/yugioh-world-championship-jpp-cards-world-championship-2023-pack",
       "local_image_small": null,
       "local_image_large": null
