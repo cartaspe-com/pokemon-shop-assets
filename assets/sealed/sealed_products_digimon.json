@@ -1,7 +1,7 @@
 {
   "source": "tcgcsv.com",
   "category": "Digimon Card Game",
-  "product_count": 357,
+  "product_count": 388,
   "products": [
     {
       "product_id": 484841,
@@ -3535,6 +3535,28 @@
       "local_image_large": null
     },
     {
+      "product_id": 739817,
+      "name": "Gabumon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739817/digimon-card-game-malevolent-vii-gabumon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 739791,
+      "name": "LadyDevimon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739791/digimon-card-game-malevolent-vii-ladydevimon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
       "product_id": 736144,
       "name": "Malevolent VII Booster Box",
       "set_name": "Malevolent VII",
@@ -3579,6 +3601,39 @@
       "local_image_large": null
     },
     {
+      "product_id": 739792,
+      "name": "Tokomon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739792/digimon-card-game-malevolent-vii-tokomon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 739795,
+      "name": "Tsukaimon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739795/digimon-card-game-malevolent-vii-tsukaimon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
+      "product_id": 739812,
+      "name": "Tsunomon",
+      "set_name": "Malevolent VII",
+      "set_code": "dgm-starter-deck-25-rubeusdramon-release-event-cards",
+      "group_id": 24931,
+      "published_on": "2027-01-22T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739812/digimon-card-game-malevolent-vii-tsunomon",
+      "local_image_small": null,
+      "local_image_large": null
+    },
+    {
       "product_id": 730026,
       "name": "Yukinamon Starter Deck",
       "set_name": "Starter Deck 26: Yukinamon",
@@ -3599,6 +3654,292 @@
       "tcgplayer_url": "https://www.tcgplayer.com/product/730027/digimon-card-game-starter-deck-26-yukinamon-yukinamon-starter-deck-display",
       "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon/730027_small.jpg",
       "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon/730027_large.jpg"
+    },
+    {
+      "product_id": 739813,
+      "name": "Gemmon - BD01-02",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739813/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-gemmon-bd01-02",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739813_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739813_large.jpg"
+    },
+    {
+      "product_id": 739806,
+      "name": "Gemmon - SD01-02",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739806/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-gemmon-sd01-02",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739806_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739806_large.jpg"
+    },
+    {
+      "product_id": 739794,
+      "name": "Gemmon - ST25-02",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739794/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-gemmon-st25-02",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739794_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739794_large.jpg"
+    },
+    {
+      "product_id": 739816,
+      "name": "Kanata Hondo - BD01-10",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739816/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-kanata-hondo-bd01-10",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739816_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739816_large.jpg"
+    },
+    {
+      "product_id": 739799,
+      "name": "Kanata Hondo - ST25-06",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739799/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-kanata-hondo-st25-06",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739799_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739799_large.jpg"
+    },
+    {
+      "product_id": 739814,
+      "name": "Liskmon - BD01-03",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739814/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-liskmon-bd01-03",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739814_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739814_large.jpg"
+    },
+    {
+      "product_id": 739807,
+      "name": "Liskmon - SD01-03",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739807/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-liskmon-sd01-03",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739807_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739807_large.jpg"
+    },
+    {
+      "product_id": 739796,
+      "name": "Liskmon - ST25-03",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739796/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-liskmon-st25-03",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739796_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739796_large.jpg"
+    },
+    {
+      "product_id": 739801,
+      "name": "Renamon",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739801/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-renamon",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739801_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739801_large.jpg"
+    },
+    {
+      "product_id": 739818,
+      "name": "Renamon - BD02-02",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739818/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-renamon-bd02-02",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739818_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739818_large.jpg"
+    },
+    {
+      "product_id": 739809,
+      "name": "Renamon - SD02-02",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739809/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-renamon-sd02-02",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739809_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739809_large.jpg"
+    },
+    {
+      "product_id": 739815,
+      "name": "Reptilimon - BD01-05",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739815/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-reptilimon-bd01-05",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739815_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739815_large.jpg"
+    },
+    {
+      "product_id": 739808,
+      "name": "Reptilimon - SD01-04",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739808/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-reptilimon-sd01-04",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739808_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739808_large.jpg"
+    },
+    {
+      "product_id": 739797,
+      "name": "Reptilimon - ST25-04",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739797/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-reptilimon-st25-04",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739797_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739797_large.jpg"
+    },
+    {
+      "product_id": 739798,
+      "name": "Rubeusdramon // Burning Drive",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739798/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-rubeusdramon-burning-drive",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739798_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739798_large.jpg"
+    },
+    {
+      "product_id": 739803,
+      "name": "Sekkamon",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739803/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-sekkamon",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739803_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739803_large.jpg"
+    },
+    {
+      "product_id": 739820,
+      "name": "Sekkamon - BD02-04",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739820/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-sekkamon-bd02-04",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739820_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739820_large.jpg"
+    },
+    {
+      "product_id": 739811,
+      "name": "Sekkamon - SD02-04",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739811/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-sekkamon-sd02-04",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739811_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739811_large.jpg"
+    },
+    {
+      "product_id": 739802,
+      "name": "Tenkomon",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739802/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-tenkomon",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739802_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739802_large.jpg"
+    },
+    {
+      "product_id": 739819,
+      "name": "Tenkomon - BD02-03",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739819/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-tenkomon-bd02-03",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739819_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739819_large.jpg"
+    },
+    {
+      "product_id": 739810,
+      "name": "Tenkomon - SD02-03",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739810/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-tenkomon-sd02-03",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739810_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739810_large.jpg"
+    },
+    {
+      "product_id": 739793,
+      "name": "Tokomon",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739793/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-tokomon",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739793_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739793_large.jpg"
+    },
+    {
+      "product_id": 739821,
+      "name": "Valner Dragnogh - BD02-08",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739821/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-valner-dragnogh-bd02-08",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739821_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739821_large.jpg"
+    },
+    {
+      "product_id": 739805,
+      "name": "Valner Dragnogh - ST26-06",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739805/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-valner-dragnogh-st26-06",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739805_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739805_large.jpg"
+    },
+    {
+      "product_id": 739800,
+      "name": "Viximon",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739800/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-viximon",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739800_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739800_large.jpg"
+    },
+    {
+      "product_id": 739804,
+      "name": "Yukinamon // Ice Beast Caricatures",
+      "set_name": "Starter Deck 25-26: Welcome Tamers Pack Vol. 3",
+      "set_code": "dgm-starter-deck-26-yukinamon-release-event-cards",
+      "group_id": 24930,
+      "published_on": "2026-11-27T00:00:00",
+      "tcgplayer_url": "https://www.tcgplayer.com/product/739804/digimon-card-game-starter-deck-25-26-welcome-tamers-pack-vol-3-yukinamon-ice-beast-caricatures",
+      "local_image_small": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739804_small.jpg",
+      "local_image_large": "assets/sealed/digimon/dgm-starter-deck-26-yukinamon-release-event-cards/739804_large.jpg"
     },
     {
       "product_id": 668499,
